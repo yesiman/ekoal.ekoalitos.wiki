@@ -1,7 +1,8 @@
 **1. Migration ekoality**<br/>
 &nbsp;[[1.1 Etat des lieux|project-state ]]<br/>
-&nbsp;[[1.2 Lot 2|Lot 2 - Front Theme validation / Theme integration]]<br/>
-&nbsp;[[1.3 Lot 3|1.3 Lot 3]]<br/>
+&nbsp;[[1.2 V1|Lot 2 - Front Theme validation / Theme integration]]<br/>
+&nbsp;[[1.3 VOS|1.3 Lot 3]]<br/>
+&nbsp;[[1.3 VOS|1.3 Lot 3]]<br/>
 **[[2. Documentation fonctionnelle|Documentation-fonctionnelle]]**<br/>
 **[[3. Documentation utilisateur|Documentation-utilisateur]]**<br/>
 &nbsp;[[3.1 Traductions|Traduction statiques]]<br/>

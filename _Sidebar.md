@@ -1,4 +1,4 @@
-**[[1. EKIT Migration]]**<br/>
+**1. Migration ekoality**<br/>
 &nbsp;[[1.1 Etat des lieux|project-state ]]<br/>
 &nbsp;[[1.2 Lot 2|Lot 2 - Front Theme validation / Theme integration]]<br/>
 &nbsp;[[1.3 Lot 3|1.3 Lot 3]]<br/>

@@ -1,5 +1,5 @@
-**[[1. Documentation technique|1. Documentation-technique]]**<br/>
-&nbsp;[[1.1 Lot 1|Lot 1 - Server configuration / eKoalIT core deployment]]<br/>
+**[[1. EKIT Migration]]**<br/>
+&nbsp;[[1.1 Etat des lieux|project-state ]]<br/>
 &nbsp;[[1.2 Lot 2|Lot 2 - Front Theme validation / Theme integration]]<br/>
 &nbsp;[[1.3 Lot 3|1.3 Lot 3]]<br/>
 **[[2. Documentation fonctionnelle|Documentation-fonctionnelle]]**<br/>

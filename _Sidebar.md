@@ -5,6 +5,7 @@
 &nbsp;[[1.4 Choix techniques|1.4 Choix techniques]]<br/>
 **2. Installation**<br/>
 **3. Documentation technique**<br/>
+&nbsp;[[3.1 Droits utilisateurs|3.1 Droits utilisateurs]]<br/>
 **[4. Questions fréquentes](https://github.com/)**<br/>
 &nbsp;[4.1. Demande d'évolution](https://github.com/)<br/>
 &nbsp;[4.2. Déclarer un bug](https://github.com/)<br/>

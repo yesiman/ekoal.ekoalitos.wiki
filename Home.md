@@ -5,6 +5,11 @@
 * Collections
 
 
+Un object est lié a un utilisateur->
+Des objects sont liés a un projet
+Si liaison d'un prototype a projet alors liaison des propriétés au projet
+Un prototype peut être modifiée dans un projet, sa base reste inchangée
+
 MIGRATION EKOALIIT -> EKIT.OS
 
 EKOALIT

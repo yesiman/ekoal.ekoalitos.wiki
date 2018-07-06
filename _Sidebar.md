@@ -8,6 +8,7 @@
 &nbsp;[[3.1 Droits utilisateurs|3.1 Droits utilisateurs]]<br/>
 &nbsp;[[3.2 Workflow Sauvegarde des données|3.2 Workflow Sauvegarde des données]]<br/>
 &nbsp;[[3.3 Languages]]<br/>
+&nbsp;[[3.4 Droits objets ]]<br/>
 **4. Fonctionnalités**<br/>
 &nbsp;[[4.1 Gestion de tous types de données|4.1 Gestion de tous types de données]]<br/>
 &nbsp;[[4.2 Fonctionnalités complémentaires|4.2 Fonctionnalités complémentaires]]<br/>

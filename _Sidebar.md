@@ -5,6 +5,7 @@
 &nbsp;[[1.4 Choix techniques|1.4 Choix techniques]]<br/>
 &nbsp;[[1.5 Procédure|1.5 Méthodologie]]<br/>
 **2. Installation**<br/>
+&nbsp;[[2.1 Environnements|2.1 Environnements]]<br/>
 **3. Documentation technique**<br/>
 &nbsp;[[3.1 Droits utilisateurs|3.1 Droits utilisateurs]]<br/>
 &nbsp;[[3.2 Workflow Sauvegarde des données|3.2 Workflow Sauvegarde des données]]<br/>

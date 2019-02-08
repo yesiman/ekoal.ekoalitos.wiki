@@ -1,8 +1,3 @@
-Profils/prototpypes standards
-Decoupage code standar/custom
-Paramètres projet
-
-
 * Etat des lieux
 * Technologies
 * Installation

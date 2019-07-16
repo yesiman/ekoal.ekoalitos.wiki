@@ -5,7 +5,8 @@
 &nbsp;[[1.4 Choix techniques|1.4 Choix techniques]]<br/>
 &nbsp;[[1.5 Procédure|1.5 Méthodologie]]<br/>
 **2. Installation**<br/>
-&nbsp;[[2.1 Environnements|2.1 Environnements]]<br/>
+&nbsp;[[2.1 Serveur|2.1 Serveur]]<br/>
+&nbsp;[[2.2 Dépendances|2.2 Dépendances]]<br/>
 &nbsp;[[2.2 Procédure|2.1 Procédure]]<br/>
 **3. Documentation technique**<br/>
 &nbsp;[[3.1 Droits utilisateurs|3.1 Droits utilisateurs]]<br/>

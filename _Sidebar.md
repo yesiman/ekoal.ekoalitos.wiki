@@ -7,6 +7,7 @@
 **2. Installation**<br/>
 &nbsp;[[2.1 Serveur|2.1 Serveur]]<br/>
 &nbsp;[[2.2 Dépendances|2.2 Dépendances]]<br/>
+&nbsp;[[2.3 Clonage ekitos repositories|2.3 Clonage ekitos repositories]]<br/>
 &nbsp;[[2.2 Procédure|2.1 Procédure]]<br/>
 **3. Documentation technique**<br/>
 &nbsp;[[3.1 Droits utilisateurs|3.1 Droits utilisateurs]]<br/>

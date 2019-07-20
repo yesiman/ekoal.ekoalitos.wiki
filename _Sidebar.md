@@ -8,7 +8,7 @@
 &nbsp;[[2.1 Serveur|2.1 Serveur]]<br/>
 &nbsp;[[2.2 Dépendances|2.2 Dépendances]]<br/>
 &nbsp;[[2.3 Clonage ekitos repositories|2.3 Clonage ekitos repositories]]<br/>
-&nbsp;[[2.4 Paramétrage répertoire médias|2.4 Paramétrage répertoire médias]]<br/>
+&nbsp;[[2.4 Répertoire médias|2.4 Répertoire médias]]<br/>
 &nbsp;[[2.5 Déploiement site web|2.4 Déploiement site web]]<br/>
 &nbsp;[[2.X Procédure complète|2.X Procédure complète]]<br/>
 **3. Documentation technique**<br/>

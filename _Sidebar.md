@@ -9,7 +9,8 @@
 &nbsp;[[2.2 Dépendances|2.2 Dépendances]]<br/>
 &nbsp;[[2.3 Clonage ekitos repositories|2.3 Clonage ekitos repositories]]<br/>
 &nbsp;[[2.4 Répertoire médias|2.4 Répertoire médias]]<br/>
-&nbsp;[[2.5 Déploiement site web|2.4 Déploiement site web]]<br/>
+&nbsp;[[2.5 Déploiement site web|2.5 Déploiement site web]]<br/>
+&nbsp;[[2.6 Process management|2.6 Process management]]<br/>
 &nbsp;[[2.X Procédure complète|2.X Procédure complète]]<br/>
 **3. Documentation technique**<br/>
 &nbsp;[[3.1 Droits utilisateurs|3.1 Droits utilisateurs]]<br/>

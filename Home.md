@@ -82,3 +82,9 @@ OBJECTS_LANGS
 objectUID
 prop1
 prop2
+
+OIP-V2	agrisource.org	151.80.234.26		MongoDB	koala_test			yesi:APoniX7yT2019
+OCP	ocp.circasa-project.eu	178.128.203.14		MongoDB	koala			yesi:cROTpon78
+ISOLIFE	isolife.ekoal.org	157.230.20.79	DigitalOcean	MongoDB	koala	5cb024648e520755a03397a5	root:2019-AX-iatb	yesi:2019-AX-iatb
+								yesi:OIuy2019-AX!
+								yesi:OIuy2019-

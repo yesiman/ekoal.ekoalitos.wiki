@@ -26,6 +26,7 @@
 &nbsp;[[3.6 Types Prototypes standarts ]]<br/>
 &nbsp;[[3.7 Structuratoin du code ]]<br/>
 &nbsp;[[3.8 Paramètres d'un projet ]]<br/>
+&nbsp;[[3.9 Paramètres d'un prototype ]]<br/>
 **5. Multi-Sites**<br/>
 **5. Fonctionnalités**<br/>
 &nbsp;[[4.1 Gestion de tous types de données|4.1 Gestion de tous types de données]]<br/>

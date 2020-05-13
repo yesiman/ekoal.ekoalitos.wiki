@@ -16,6 +16,7 @@
 &nbsp;&nbsp;&nbsp;[[2.6.3 Front|2.6.3 Front]]<br/>
 &nbsp;[[2.7 Process management|2.7 Process management]]<br/>
 &nbsp;[[2.8 Mongo Log rotation|2.8 Mongo Log rotation]]<br/>
+&nbsp;[[2.9 Génération thumbnails pdf|2.9 Génération thumbnails pdf]]<br/>
 &nbsp;[[2.X Procédure complète|2.X Procédure complète]]<br/>
 **3. Documentation technique**<br/>
 &nbsp;[[3.1 Droits utilisateurs|3.1 Droits utilisateurs]]<br/>
